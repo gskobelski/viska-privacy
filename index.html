@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viska — polityka prywatności</title>
+<style>
+  :root { --text: #1c1c1e; --muted: #6e6e73; --accent: #4f46e5; --bg: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --text: #f2f2f7; --muted: #a1a1a6; --accent: #8b87ff; --bg: #000000; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  p, li { margin: 0 0 8px; }
+  ul { padding-left: 24px; margin: 0; }
+  .muted { color: var(--muted); font-size: 15px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Viska — polityka prywatności</h1>
+  <p class="muted">Ostatnia zmiana: 3 grudnia 2026</p>
+  <p>Viska to prywatny notatnik głosowy testowany przez TestFlight. Autor aplikacji (Gracjan Skobelski) <strong>nie zbiera żadnych danych</strong>: nie ma serwera, kont, analityki ani reklam.</p>
+  <h2>Co dzieje się z Twoimi danymi</h2>
+  <ul>
+    <li>Nagrania, transkrypty i notatki są zapisane tylko na Twoim iPhonie.</li>
+    <li>Żeby zrobić notatkę, aplikacja wysyła nagranie do <strong>ElevenLabs</strong> (transkrypcja), a transkrypt do <strong>Anthropic</strong> (notatka). Robi to Twoimi kluczami API, na Twoje konta, według zasad prywatności tych firm: <a href="https://elevenlabs.io/privacy-policy">elevenlabs.io/privacy-policy</a> i <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>.</li>
+    <li>Nagranie jest kasowane z telefonu, gdy notatka jest gotowa. Gdy coś się nie uda, zostaje do ponownej próby.</li>
+    <li>Klucze API są w pęku kluczy iOS na Twoim telefonie i nigdzie indziej.</li>
+    <li>Notatkę wysyłasz dalej sam (Mail, Udostępnij). Aplikacja nie robi tego automatycznie.</li>
+  </ul>
+  <h2>Usunięcie danych</h2>
+  <p>Usuń notatkę w aplikacji albo usuń aplikację z telefonu.</p>
+  <h2>Kontakt</h2>
+  <p>TestFlight → Viska → Wyślij opinię.</p>
+</main>
+</body>
+</html>
